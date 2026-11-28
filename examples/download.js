@@ -2,7 +2,7 @@
 // Run: node download.js
 // No API key needed.
 
-const api = "https://youtube-download-api.14-14.workers.dev";
+const api = "https://yt-dl-api.faizankhichi.me";
 
 async function getDownload(videoUrl, format = "mp3", quality) {
   const params = new URLSearchParams({ url: videoUrl, format });
