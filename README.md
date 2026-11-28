@@ -2,7 +2,7 @@
 
 A free API by **FAK LABS** that turns a YouTube link into a direct download link for MP3 audio or MP4 video. No API key, no login — just a `GET` request.
 
-- **Base URL:** `https://youtube-download-api.14-14.workers.dev/`
+- **Base URL:** `https://yt-dl-api.faizankhichi.me/`
 - **Website:** https://faizankhichi.me/
 - **Downloader:** https://zorasave.faizankhichi.me/
 
@@ -11,7 +11,7 @@ A free API by **FAK LABS** that turns a YouTube link into a direct download link
 ## Quick start
 
 ```bash
-curl "https://youtube-download-api.14-14.workers.dev/?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=mp3"
+curl "https://yt-dl-api.faizankhichi.me/?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=mp3"
 ```
 
 Response:
@@ -20,12 +20,12 @@ Response:
 {
   "success": true,
   "title": "Unknown",
-  "downloadUrl": "https://youtube-download-api.14-14.workers.dev/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=mp3&k=dl",
+  "downloadUrl": "https://yt-dl-api.faizankhichi.me/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=mp3&k=dl",
   "format": "mp3",
   "quality": "128",
   "videoId": "dQw4w9WgXcQ",
-  "thumbnail": "https://youtube-download-api.14-14.workers.dev/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=jpg&k=thumb",
-  "directUrl": "https://youtube-download-api.14-14.workers.dev/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=mp3&k=dl",
+  "thumbnail": "https://yt-dl-api.faizankhichi.me/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=jpg&k=thumb",
+  "directUrl": "https://yt-dl-api.faizankhichi.me/dl?u=...&exp=1795881129&sig=...&v=dQw4w9WgXcQ&f=mp3&k=dl",
   "expiresAt": "2026-11-28T15:52:09.000Z",
   "expiresInSeconds": 10800,
   "websiteUrl": "https://faizankhichi.me/",
@@ -63,13 +63,13 @@ Examples:
 
 ```bash
 # MP3 audio, best quality
-curl "https://youtube-download-api.14-14.workers.dev/?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=mp3&quality=320"
+curl "https://yt-dl-api.faizankhichi.me/?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=mp3&quality=320"
 
 # MP4 video, 1080p
-curl "https://youtube-download-api.14-14.workers.dev/?url=https://youtu.be/dQw4w9WgXcQ&format=mp4&quality=1080"
+curl "https://yt-dl-api.faizankhichi.me/?url=https://youtu.be/dQw4w9WgXcQ&format=mp4&quality=1080"
 
 # A Short
-curl "https://youtube-download-api.14-14.workers.dev/?url=https://www.youtube.com/shorts/dQw4w9WgXcQ&format=mp3"
+curl "https://yt-dl-api.faizankhichi.me/?url=https://www.youtube.com/shorts/dQw4w9WgXcQ&format=mp3"
 ```
 
 ---
@@ -149,7 +149,7 @@ Runnable examples live in [`examples/`](examples/):
 **JavaScript** — [`examples/download.js`](examples/download.js):
 
 ```js
-const api = "https://youtube-download-api.14-14.workers.dev";
+const api = "https://yt-dl-api.faizankhichi.me";
 const res = await fetch(`${api}/?url=${encodeURIComponent("https://www.youtube.com/watch?v=dQw4w9WgXcQ")}&format=mp3`);
 const data = await res.json();
 if (!data.success) throw new Error(data.error);
@@ -162,7 +162,7 @@ console.log("Expires:", data.expiresAt);
 ```python
 import requests
 
-api = "https://youtube-download-api.14-14.workers.dev"
+api = "https://yt-dl-api.faizankhichi.me"
 data = requests.get(api, params={
     "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
     "format": "mp3",
@@ -176,7 +176,7 @@ print("Expires:", data["expiresAt"])
 **cURL** — [`examples/download.sh`](examples/download.sh):
 
 ```bash
-API="https://youtube-download-api.14-14.workers.dev"
+API="https://yt-dl-api.faizankhichi.me"
 URL=$(curl -s "$API/?url=https://www.youtube.com/watch?v=dQw4w9WgXcQ&format=mp3" \
   | python3 -c "import json,sys; print(json.load(sys.stdin)['downloadUrl'])")
 curl -L -o "FAK LABS - dQw4w9WgXcQ.mp3" "$URL"
