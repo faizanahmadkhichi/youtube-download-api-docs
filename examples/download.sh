@@ -3,7 +3,7 @@
 # Run: bash download.sh
 # No API key needed.
 
-API="https://youtube-download-api.14-14.workers.dev"
+API="https://yt-dl-api.faizankhichi.me"
 VIDEO="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 
 # 1. Ask the API for a download link (MP3, 320kbps).
