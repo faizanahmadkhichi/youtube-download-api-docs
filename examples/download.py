@@ -4,7 +4,7 @@
 
 import requests
 
-API = "https://youtube-download-api.14-14.workers.dev"
+API = "https://yt-dl-api.faizankhichi.me"
 
 
 def get_download(video_url, fmt="mp3", quality=None):
